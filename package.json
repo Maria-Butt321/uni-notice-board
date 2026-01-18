@@ -1,0 +1,28 @@
+{
+  "name": "uni-notice-board",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "lint:html": "htmlhint src/**/*.html",
+    "lint:css": "stylelint styles/**/*.css",
+    "build": "parcel build src/index.html --dist-dir dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Maria-Butt321/uni-notice-board.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Maria-Butt321/uni-notice-board/issues"
+  },
+  "homepage": "https://github.com/Maria-Butt321/uni-notice-board#readme",
+  "devDependencies": {
+    "htmlhint": "^1.8.0",
+    "parcel": "^2.16.3",
+    "stylelint": "^17.0.0",
+    "stylelint-config-standard": "^40.0.0"
+  }
+}
